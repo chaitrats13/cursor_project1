@@ -1,0 +1,51 @@
+payment_id,order_id,payment_method,status
+1,1,Debit Card,Success
+2,2,Credit Card,Success
+3,3,UPI,Failed
+4,4,Credit Card,Success
+5,5,Net Banking,Success
+6,6,UPI,Failed
+7,7,Debit Card,Success
+8,8,Net Banking,Failed
+9,9,Net Banking,Success
+10,10,Debit Card,Failed
+11,11,Net Banking,Failed
+12,12,Net Banking,Success
+13,13,UPI,Failed
+14,14,Net Banking,Failed
+15,15,Debit Card,Failed
+16,16,Net Banking,Failed
+17,17,Net Banking,Success
+18,18,Credit Card,Failed
+19,19,Net Banking,Failed
+20,20,Credit Card,Failed
+21,21,UPI,Failed
+22,22,Net Banking,Failed
+23,23,Credit Card,Failed
+24,24,Credit Card,Success
+25,25,Net Banking,Failed
+26,26,Credit Card,Failed
+27,27,Credit Card,Failed
+28,28,Credit Card,Success
+29,29,Net Banking,Success
+30,30,UPI,Success
+31,31,Net Banking,Success
+32,32,UPI,Failed
+33,33,UPI,Failed
+34,34,Debit Card,Success
+35,35,Credit Card,Failed
+36,36,Debit Card,Failed
+37,37,Debit Card,Failed
+38,38,UPI,Success
+39,39,UPI,Failed
+40,40,UPI,Success
+41,41,Debit Card,Failed
+42,42,UPI,Failed
+43,43,UPI,Failed
+44,44,Debit Card,Success
+45,45,UPI,Success
+46,46,Net Banking,Failed
+47,47,UPI,Failed
+48,48,UPI,Success
+49,49,Net Banking,Success
+50,50,Net Banking,Success
